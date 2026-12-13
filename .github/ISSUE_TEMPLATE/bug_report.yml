@@ -1,0 +1,28 @@
+name: Report a workflow problem
+description: Explain a problem using only invented facts.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Keep the title and report fictional. Never add names, case details, private links, logs, screenshots or attachments. Use SECURITY.md for sensitive reports. We cannot advise on individual petitions.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have included only fictional examples and no personal or confidential information.
+          required: true
+  - type: input
+    id: component
+    attributes:
+      label: Affected file or task
+      placeholder: "For example, START.md in v0.1.0-rc.1"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Fictional example
+      description: "What did you try, what happened and what did you expect?"
+    validations:
+      required: true
